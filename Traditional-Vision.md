@@ -1,4 +1,4 @@
-https://wikidocs.net/196455
+https://wikidocs.net/196455 openCV 예제
 
 https://moon-coco.tistory.com/6
 
