@@ -1,3 +1,3 @@
-Traditional
+[[Traditional Vision]]
 
 Deep Learning
